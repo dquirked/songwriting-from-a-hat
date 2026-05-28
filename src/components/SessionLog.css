@@ -1,0 +1,87 @@
+.session-log {
+  margin: var(--space-xl) 0 var(--space-2xl);
+}
+
+.session-log-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--space-md);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.session-log-toggle:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.toggle-arrow {
+  transition: transform var(--transition-fast);
+}
+
+.toggle-arrow.open {
+  transform: rotate(180deg);
+}
+
+.session-log-entries {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.log-entry {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: var(--space-md);
+}
+
+.log-entry-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+}
+
+.log-entry-type {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.log-entry-time {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.log-entry-draws {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.log-draw {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.log-draw-emoji {
+  flex-shrink: 0;
+}
+
+.log-draw-slip {
+  color: var(--hat-color);
+}

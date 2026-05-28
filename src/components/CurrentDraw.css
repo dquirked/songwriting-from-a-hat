@@ -1,0 +1,46 @@
+.current-draw {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: var(--space-lg);
+  margin: var(--space-md) 0;
+}
+
+.current-draw-title {
+  margin: 0 0 var(--space-md);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+}
+
+.current-draw-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.current-draw-item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.current-draw-hat {
+  flex-shrink: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  min-width: 10em;
+}
+
+.current-draw-item.filled .current-draw-slip {
+  color: var(--hat-color);
+}
+
+.current-draw-slip {
+  color: var(--text-muted);
+}
